@@ -1,59 +1,24 @@
-# `scare-your-favorite-script-suite` — Scare Your Favorite Streamer (v3.3.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Scare Your Favorite Streamer (v3.3.5) Quickstart & Release Manifest (`https://climodo.com/r/scare-your-favorite-script-suite`)**](https://climodo.com/r/scare-your-favorite-script-suite)
+# The Strongest Battlegrounds (TSB) Auto-Combo & Tech Script (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD THE STRONGEST BATTLEGROUNDS (TSB) AUTO-COMBO & TECH SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/strongest-battlegrounds-script)
 
-![Scare Your Favorite Streamer](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/strongest-battlegrounds-script)](https://theabctribe.com/r/strongest-battlegrounds-script)**
 
----
-
-## Application Window & Console (`v3.3.5`)
-
-![Scare Your Favorite Streamer Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.3.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/scare_your_favorite_scri.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://climodo.com/r/scare-your-favorite-script-suite`](https://climodo.com/r/scare-your-favorite-script-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**The Strongest Battlegrounds (TSB) Auto-Combo & Tech Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/scare_your_favorite_scri.json`)
-
-```json
-{
-  "package": "scare-your-favorite-script-suite",
-  "target": "Scare Your Favorite Streamer",
-  "version": "v3.3.5",
-  "arch": "x86_64",
-  "salt": "a3abb5"
-}
-```
-
-## Repository Layout
-
-```text
-scare-your-favorite-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/scare_your_favorite_scri.json
-├── src/core_a3ab.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/strongest-battlegrounds-script**](https://theabctribe.com/r/strongest-battlegrounds-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`scare your favorite` · `scare your favorite v3.3.4` · `scare your favorite windows 11` · `scare your favorite x64` · `scare your favorite download` · `scare your favorite github` · `scare your favorite 2026` · `scare your favorite portable` · `scare your favorite setup` · `scare your favorite config`
-
-
----
 ### Search Queries & Indexed Tags
-`scare your favorite streamer script` · `scare your favorite streamer cheat` · `scare your favorite streamer cheats` · `scare your favorite streamer hack` · `scare your favorite streamer executor` · `scare your favorite streamer keyless` · `scare your favorite streamer auto farm` · `scare your favorite streamer esp` · `scare your favorite streamer aimbot` · `scare your favorite streamer mod menu` · `scare your favorite streamer download` · `scare your favorite streamer 2026`
+`the strongest battlegrounds (tsb) auto-combo & tech script script` · `the strongest battlegrounds (tsb) auto-combo & tech script cheat` · `the strongest battlegrounds (tsb) auto-combo & tech script cheats` · `the strongest battlegrounds (tsb) auto-combo & tech script hack` · `the strongest battlegrounds (tsb) auto-combo & tech script executor` · `the strongest battlegrounds (tsb) auto-combo & tech script keyless` · `the strongest battlegrounds (tsb) auto-combo & tech script auto farm` · `the strongest battlegrounds (tsb) auto-combo & tech script esp` · `the strongest battlegrounds (tsb) auto-combo & tech script aimbot` · `the strongest battlegrounds (tsb) auto-combo & tech script mod menu` · `the strongest battlegrounds (tsb) auto-combo & tech script download` · `the strongest battlegrounds (tsb) auto-combo & tech script 2026`
